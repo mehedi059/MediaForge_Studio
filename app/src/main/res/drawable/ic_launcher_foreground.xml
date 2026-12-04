@@ -1,1 +1,19 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Outer Gradient Ring -->
+    <path
+        android:fillColor="#38BDF8"
+        android:pathData="M54,24A30,30 0 1,0 54,84A30,30 0 1,0 54,24ZM54,78A24,24 0 1,1 54,30A24,24 0 1,1 54,78Z" />
+    <!-- Play / Media Triangle -->
+    <path
+        android:fillColor="#F43F5E"
+        android:pathData="M43,39L63,51L43,63Z" />
+    <!-- Sound Wave Bars -->
+    <path
+        android:fillColor="#A855F7"
+        android:pathData="M65,42h4v20h-4zM72,47h4v10h-4z" />
+</vector>
 
